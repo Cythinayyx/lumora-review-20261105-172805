@@ -1,0 +1,1 @@
+var e={SGD:`新加坡元`,USD:`美元`,CNY:`人民币`,HKD:`港币`,EUR:`欧元`,GBP:`英镑`,MYR:`马来西亚林吉特`,AUD:`澳元`,JPY:`日元`},t=t=>t.map(t=>({value:t,label:`${t} · ${e[t]||t}`}));export{t};
