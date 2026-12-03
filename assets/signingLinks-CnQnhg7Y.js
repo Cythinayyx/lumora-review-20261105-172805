@@ -1,0 +1,1 @@
+var e=new Map;function t(t,n,r){e.set(`${t}:${n}`,r)}function n(t,n){return e.get(`${t}:${n}`)}function r(){e.clear()}export{t as n,n as r,r as t};

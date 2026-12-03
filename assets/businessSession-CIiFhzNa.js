@@ -1,0 +1,1 @@
+import{Gt as e,sn as t}from"./index-BFFd-fzm.js";import{t as n}from"./business-avatar-preset-XCiIqmnx.js";var r=t({businessIdentity:()=>a,businessRoleLabels:()=>i}),i={business_staff:`业务专员`},a=e({id:`preview-business-staff`,name:`陈嘉宁`,role:`business_staff`,avatar:n});export{i as n,r,a as t};

@@ -1,0 +1,1 @@
+import{Kt as e,tt as t}from"./index-BFFd-fzm.js";import{p as n}from"./Teleport-3Hlhc8lZ.js";function r(){let r=e();return{primitiveElement:r,currentElement:t(()=>[`#text`,`#comment`].includes(r.value?.$el.nodeName)?r.value?.$el.nextElementSibling:n(r))}}export{r as t};

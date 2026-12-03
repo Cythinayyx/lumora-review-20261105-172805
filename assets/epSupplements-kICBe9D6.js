@@ -1,0 +1,1 @@
+var e=[{id:`statement`,label:`公司最近 3 个月银行流水`,hint:`公司账户的对账单 PDF，流水越多越好`},{id:`contracts`,label:`更多业务合同或发票`,hint:`以新加坡公司名义签订、双方已签署`},{id:`lease`,label:`办公室租赁合同`,hint:`公司实际办公地址的租约`},{id:`website`,label:`公司网站`,hint:`网址，网站上能看到公司业务和联系方式`}],t=t=>e.find(e=>e.id===t)?.label||t;export{t as n,e as t};
