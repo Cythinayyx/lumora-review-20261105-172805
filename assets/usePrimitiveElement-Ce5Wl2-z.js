@@ -1,1 +1,0 @@
-import{Kt as e,tt as t}from"./index-BC6LzVYM.js";import{p as n}from"./Teleport-UYVht1wU.js";function r(){let r=e();return{primitiveElement:r,currentElement:t(()=>[`#text`,`#comment`].includes(r.value?.$el.nodeName)?r.value?.$el.nextElementSibling:n(r))}}export{r as t};

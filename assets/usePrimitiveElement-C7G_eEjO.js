@@ -1,0 +1,1 @@
+import{Kt as e,tt as t}from"./index-BtWOGi_l.js";import{p as n}from"./Teleport-D0T8M42h.js";function r(){let r=e();return{primitiveElement:r,currentElement:t(()=>[`#text`,`#comment`].includes(r.value?.$el.nodeName)?r.value?.$el.nextElementSibling:n(r))}}export{r as t};
