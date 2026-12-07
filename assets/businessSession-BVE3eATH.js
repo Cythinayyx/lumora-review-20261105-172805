@@ -1,0 +1,1 @@
+import{Gt as e,sn as t}from"./index-D-CJ4L8U.js";import{t as n}from"./business-avatar-preset-BWUiPakL.js";var r=t({businessIdentity:()=>a,businessRoleLabels:()=>i}),i={business_staff:`业务专员`,staff:`业务顾问`,admin:`超级管理员`},a=e({id:`preview-business-staff`,name:`陈嘉宁`,role:`business_staff`,avatar:n,areas:[`incorporation`,`bank`,`ep`],manager:!1});export{i as n,r,a as t};

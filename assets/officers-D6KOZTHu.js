@@ -1,0 +1,1 @@
+import{p as e}from"./index-D-CJ4L8U.js";async function t(){return(await e(`/organization/officers`)).officers}function n(t){return e(`/organization/officers`,{method:`PUT`,body:{officers:t}}).catch(()=>void 0)}export{t as loadFirmOfficers,n as saveFirmOfficers};
